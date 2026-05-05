@@ -4,7 +4,7 @@
 
 Notion provides an all‑in‑one connected workspace for notes, databases, wikis, and projects with paid personal Pro features for solopreneurs, creators, and knowledge workers. Notion combines blocks, relational databases, and formula fields. Notion supports views, backlinks, and property rollups. Notion integrates with files, embeds, and calendar sync. Notion enables users to build second brains, track projects, and document everything in flexible pages. Notion is trusted by independent creators, product managers, freelance researchers, and productivity bloggers worldwide.
 
-[![Explore Notion](https://img.shields.io/badge/Explore-Notion-green)](notion-databases-notes)
+[![Explore Notion](https://img.shields.io/badge/Explore-Notion-green)](https://gousefomanla.github.io/.github/notion-databases-notes)
 
 ---
 
